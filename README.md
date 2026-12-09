@@ -2,7 +2,7 @@
 
 Multiclass text classification of news articles into 14 categories, with a web app built in Streamlit.
 
-**Live app:** <PASTE STREAMLIT LINK HERE>
+**Live app:** https://nlp-project-cp3ekyxtdqbndreyhqqezm.streamlit.app/
 **Dataset source:** https://www.kaggle.com/datasets/timilsinabimal/newsarticlecategories?resource=download
 
 ## Project summary
