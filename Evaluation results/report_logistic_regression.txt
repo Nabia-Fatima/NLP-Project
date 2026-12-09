@@ -1,0 +1,20 @@
+                precision    recall  f1-score   support
+
+ARTS & CULTURE       0.87      0.93      0.90       201
+      BUSINESS       0.72      0.68      0.70       100
+        COMEDY       0.78      0.74      0.76        76
+         CRIME       0.76      0.85      0.80        60
+     EDUCATION       0.84      0.87      0.85        98
+ ENTERTAINMENT       0.76      0.71      0.73       100
+   ENVIRONMENT       0.79      0.90      0.84        96
+         MEDIA       0.82      0.77      0.79        69
+      POLITICS       0.81      0.83      0.82       100
+      RELIGION       0.87      0.91      0.89       100
+       SCIENCE       0.87      0.86      0.86        70
+        SPORTS       0.93      0.87      0.90       100
+          TECH       0.82      0.76      0.79       100
+         WOMEN       0.74      0.67      0.70       100
+
+      accuracy                           0.82      1370
+     macro avg       0.81      0.81      0.81      1370
+  weighted avg       0.82      0.82      0.82      1370
