@@ -3,6 +3,7 @@
 Multiclass text classification of news articles into 14 categories, with a web app built in Streamlit.
 
 **Live app:** https://nlp-project-cp3ekyxtdqbndreyhqqezm.streamlit.app/
+
 **Dataset source:** https://www.kaggle.com/datasets/timilsinabimal/newsarticlecategories?resource=download
 
 ## Project summary
@@ -46,4 +47,12 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Rerun the
+## Rerun the whole project
+
+1. Download the dataset and put it in the same folder as the notebooks.
+2. Run the notebooks in order, from `step1` to `step4`.
+3. Run `step5_streamlit_app.ipynb`, or use the `app.py` already in this repository.
+
+## How the app works
+
+The user enters a news headline or article. The app cleans the text in the same way as during training, converts it with the saved TF-IDF vectorizer, and the saved Logistic Regression model predicts the category. The app shows the predicted class, its confidence and the probabilities of the top categories.
